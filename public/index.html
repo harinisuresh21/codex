@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Daily Habit Tracker</p>
+          <h1>Build momentum one habit at a time.</h1>
+          <p class="subtitle">
+            Check in with your routines, see your streaks, and keep yourself accountable every day.
+          </p>
+        </div>
+        <div class="date-card">
+          <span class="label">Today</span>
+          <h2 id="todayDate">—</h2>
+          <p id="todaySummary">Loading your habits…</p>
+        </div>
+      </header>
+
+      <section class="grid">
+        <div class="panel">
+          <div class="panel-header">
+            <h3>Your habits</h3>
+            <p>Tap each habit when you complete it today.</p>
+          </div>
+          <div id="habitList" class="habit-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h3>Add a new habit</h3>
+            <p>Keep it short and specific.</p>
+          </div>
+          <form id="habitForm" class="habit-form">
+            <label>
+              Habit name
+              <input type="text" id="habitName" placeholder="Drink 2L of water" required />
+            </label>
+            <label>
+              Color tag
+              <input type="color" id="habitColor" value="#6c63ff" />
+            </label>
+            <button type="submit">Add habit</button>
+          </form>
+          <div class="stats">
+            <div>
+              <span class="stat-label">Completed today</span>
+              <strong id="completedCount">0</strong>
+            </div>
+            <div>
+              <span class="stat-label">Total habits</span>
+              <strong id="totalCount">0</strong>
+            </div>
+            <div>
+              <span class="stat-label">Longest streak</span>
+              <strong id="longestStreak">0 days</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel insights">
+        <div class="panel-header">
+          <h3>Weekly progress</h3>
+          <p>Track how consistent you've been in the last 7 days.</p>
+        </div>
+        <div id="weeklyProgress" class="weekly-progress"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
