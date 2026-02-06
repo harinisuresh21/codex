@@ -1,5 +1,4 @@
 const STORAGE_KEY = "habitTracker";
-
 const todayDate = document.getElementById("todayDate");
 const todaySummary = document.getElementById("todaySummary");
 const habitList = document.getElementById("habitList");
@@ -10,9 +9,7 @@ const completedCount = document.getElementById("completedCount");
 const totalCount = document.getElementById("totalCount");
 const longestStreak = document.getElementById("longestStreak");
 const weeklyProgress = document.getElementById("weeklyProgress");
-
 const formatDate = (date) => date.toISOString().split("T")[0];
-
 const state = loadState();
 
 function loadState() {
@@ -149,7 +146,7 @@ function renderWeeklyProgress() {
     date.setDate(today.getDate() - (6 - index));
     return date;
   });
-
+  #dyas for each
   days.forEach((date) => {
     const dateKey = formatDate(date);
     const completed = state.habits.filter((habit) => getCompletion(dateKey, habit.id)).length;
